@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>記録ログ</title>
-<meta name="theme-color" content="#080B16">
+<title>ジム食事</title>
+<meta name="theme-color" content="#18110C">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -12,12 +12,12 @@
 <link rel="manifest" href="manifest.json">
 <style>
 :root{color-scheme:dark}
-html,body{margin:0;background:#080B16;color:#F3E8C8;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+html,body{margin:0;background:#18110C;color:#F3E8C8;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
 main{min-height:100vh;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px 16px;text-align:center}
 img{width:112px;height:112px;border-radius:24px}
 h1{margin:0;font-size:1.5rem;letter-spacing:.08em}
 p{margin:0;line-height:1.8;color:#C9BE9E;max-width:30em}
-a.btn{display:inline-block;padding:12px 28px;border-radius:999px;background:#F6D68E;color:#080B16;font-weight:700;text-decoration:none}
+a.btn{display:inline-block;padding:12px 28px;border-radius:999px;background:#FF8A57;color:#18110C;font-weight:700;text-decoration:none}
 ol{margin:0;padding-left:1.4em;text-align:left;line-height:1.9;color:#F3E8C8}
 [hidden]{display:none!important}
 </style>
@@ -25,9 +25,9 @@ ol{margin:0;padding-left:1.4em;text-align:left;line-height:1.9;color:#F3E8C8}
 <body>
 <main>
   <img src="icon-192.png" alt="">
-  <h1>記録ログ</h1>
+  <h1>ジム食事</h1>
   <p id="msg"></p>
-  <a id="open" class="btn" href="https://claude.ai/artifact/7tidBMSpyMQn8SD28iPfXc">記録ログを開く</a>
+  <a id="open" class="btn" href="https://claude.ai/artifact/7tidBMSpyMQn8SD28iPfXc">ジム食事を開く</a>
   <section id="setup" hidden>
     <p>ホーム画面に置くには：</p>
     <ol>
@@ -42,7 +42,7 @@ ol{margin:0;padding-left:1.4em;text-align:left;line-height:1.9;color:#F3E8C8}
   var TARGET = "https://claude.ai/artifact/7tidBMSpyMQn8SD28iPfXc";
   var msg = document.getElementById("msg");
   if (location.search.indexOf("go=1") >= 0) {
-    msg.textContent = "記録ログへ移動します…";
+    msg.textContent = "ジム食事へ移動します…";
     setTimeout(function(){ location.replace(TARGET); }, 150);
   } else {
     /* 設定用の表示。この時点でアドレスを ?go=1 に変えておくと、
